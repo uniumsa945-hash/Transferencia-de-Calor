@@ -1,0 +1,37 @@
+body{
+    font-family: Arial;
+    background: #c9ff9d;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.caja{
+    background: rgba(103, 255, 192, 0.884);
+    width: 300px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+input{
+    width: 90%;
+    padding: 10px;
+    margin: 5px;
+}
+
+button{
+    padding: 10px 20px;
+    background: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover{
+    background: darkblue;
+}
+
+p{
+    font-size: 20px;
+    color: green;
+}

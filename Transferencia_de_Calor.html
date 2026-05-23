@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Transferencia de Calor</title>
+<link rel="stylesheet" href="./estilo.css">
+</head>
+    <body>
+        <div class="caja">
+            <h2>Transferencia de Calor</h2>
+            <input type="number" id="Ts" placeholder="Temperatura ambiente Ts">
+            <input type="number" id="T0" placeholder="Temperatura inicial T0">
+            <input type="number" id="k" placeholder="Constante k">
+            <input type="number" id="t" placeholder="Tiempo t">
+            <br><br>
+            <button onclick="calcular()">Calcular</button>
+            <p id="resultado"></p>
+        </div>
+        <script>
+            function calcular(){
+
+            let Ts = parseFloat(document.getElementById("Ts").value);
+            let T0 = parseFloat(document.getElementById("T0").value);
+            let k = parseFloat(document.getElementById("k").value);
+            let t = parseFloat(document.getElementById("t").value);
+            let T = Ts + (T0 - Ts) * Math.exp(-k * t);
+            T = Math.round(T);
+
+            document.getElementById("resultado").innerHTML =
+            "Temperatura final: " + T + " °F";
+            }
+
+        </script>
+    </body>
+</html>
